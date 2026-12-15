@@ -58,5 +58,5 @@ npm run verify
 
 1. 从最新的 `main` 创建工作分支，在 `src/` 修改源码或题目。直接编辑 `index.html` 的内容会在下次构建时被覆盖。
 2. 依次运行 `npm run build`、`npm test` 和 `npm run test:browser`。由集成人核对变更，确保 PR 同时包含源码和对应的 `index.html`。正式发布新版本时再更新版本号与 `CHANGELOG.md`。
-3. 在已提交的版本上运行 `npm run verify`。PR 检查通过并经另一位队友批准后合入 `main`，核对线上页面后再关闭任务。正式发版时创建带注释的版本标签和 GitHub Release，附上同一版的 `index.html`。
+3. 在已提交的版本上运行 `npm run verify`。待 `verify-site` 通过、讨论解决、独立 Agent 复核完成，由获准的集成人合入 `main`。常规 PR 无需队友批准。核对线上页面后再关闭任务。正式发版时创建带注释的版本标签和 GitHub Release，附上同一版的 `index.html`。
 4. 需要回退时，从最新的 `main` 创建修复分支，使用 `git revert` 撤销对应的发布提交并重新验证。保留历史标签，在新的修复版本中记录回退原因。
