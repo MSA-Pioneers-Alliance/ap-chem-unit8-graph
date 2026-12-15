@@ -89,18 +89,23 @@ export function conditions(e) {
     e.choice != null && why.trim() ? '已填写' : e.choice != null || why.trim() ? '缺少判断或理由' : '未作答',
   ]
 }
+// Decimal half-up boundaries for 0.169 g at three significant figures.
+function matchingMass(raw) {
+  const grams = Number(raw)
+  return grams >= 0.1685 && grams < 0.1695
+}
 export function marks(e) {
   const { mass, one, four, why, work } = e.fields
   const rated = (i) => e.ratings[i] ?? null
   return [
-    mass.trim() ? Number(Number(mass.trim()) === 0.169) : work.trim() ? rated(0) : 0,
+    mass.trim() ? Number(matchingMass(mass.trim())) : work.trim() ? rated(0) : 0,
     one.trim() ? rated(1) : 0,
     four.trim() ? rated(2) : 0,
     e.choice === 2 && why.trim() ? rated(3) : 0,
   ]
 }
 const rubric = [
-  '等物质的量需要 0.00250 mol 盐。摩尔质量约 67.52 g/mol，质量约 0.169 g。数值框按此三位有效数字的结果核对。只有过程或其他写法时请依据官方量规复核。',
+  '等物质的量需要 0.00250 mol 盐。摩尔质量约 67.52 g/mol，质量约 0.169 g。数值按三位有效数字四舍五入后核对，例如 0.1688 g 也可得分。只有过程或其他写法时请依据官方量规复核。',
   '用天平、称量纸和药匙称取 (a) 中求得的 CH₃NH₃Cl 质量。核对是否说明称量和所需质量。',
   '用少量 0.100 M 甲胺溶液润洗滴定管，排出润洗液，再装入同种溶液。只用蒸馏水会使溶液稀释。',
   'pH 约相同。共轭酸和弱碱的物质的量都减半，比值保持不变。判断和合理解释同时成立才得 1 分。',

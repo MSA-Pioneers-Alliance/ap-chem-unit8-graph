@@ -120,6 +120,18 @@ try {
     await click('check', 'handin')
     await check('1 / 4 分')
     assert.equal((await data()).papers[0].fields.mass, '')
+    for (const [mass, score] of [
+      ['0.1688', 1],
+      ['0.1685', 1],
+      ['0.16849', 0],
+      ['0.1695', 0],
+    ]) {
+      await click('correct')
+      await input('mass').fill(mass)
+      await click('check', 'handin')
+      await check(score + ' / 4 分')
+      assert.equal((await data()).papers.at(-1).fields.mass, mass)
+    }
     await reset()
     await click('exam')
     await fit()

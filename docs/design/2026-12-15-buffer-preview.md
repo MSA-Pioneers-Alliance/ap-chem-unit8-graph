@@ -21,7 +21,7 @@ flowchart LR
 
 - 首次展示全部节点，可跳过或重播引导。六个入口均可用。实验台采用深色背景，玻璃杯配实数标注，粒子同时用颜色与符号区分。窄屏改为上下阅读，数据保持并列。
 - 体验版用两个不同题族检验缓冲容量。加碱粒子模型及推理、实验数据反推浓度均要求第一次无提示答对且未标为猜测。允许立即连续试做，未验证间隔保持。首次见过后再练仅供练习。其他五个节点只有短挑战。
-- 真题采用英文转述。见 [2023 原题第 4 题](https://apcentral.collegeboard.org/media/pdf/ap23-frq-chemistry.pdf#page=15) 与 [评分指南](https://apcentral.collegeboard.org/media/pdf/ap23-sg-chemistry.pdf#page=8)。数值按参考结果核对，开放步骤按评分点自评，可留待复核。空卷计 0/4，真题模拟分不作为独立通过证据。
+- 真题采用英文转述。见 [2023 原题第 4 题](https://apcentral.collegeboard.org/media/pdf/ap23-frq-chemistry.pdf#page=15) 与 [评分指南](https://apcentral.collegeboard.org/media/pdf/ap23-sg-chemistry.pdf#page=8)。质量按三位有效数字四舍五入后与 0.169 g 核对，保留原始输入，开放步骤按评分点自评，可留待复核。空卷计 0/4，真题模拟分不作为独立通过证据。
 - 仅用虚拟作答。本地存储键为 `msa.buffers.preview.v1`。`tasks` 保存各节点进行中的步骤，`log` 保留题目编号、提交、改动、帮助与验证结果。`exam` 暂存小问，`papers` 保存交卷快照与自评。学习记录可清除本机体验版数据。浏览器清理或禁用本地存储会影响续做。没有跨设备同步或外部模型。
 - 规则导师通过按钮或 Ctrl/⌘ + / 呼出，Esc 收起。仅确认解题提示后标记受助。开放题请勿填写个人信息。体验版不用于正式测评。
 
