@@ -18,3 +18,39 @@
 学习记录只保存在当前浏览器中，教师无法远程查看。更换设备或清除浏览器数据前，请先导出备份。备份包含当前浏览器中的所有学生记录，请妥善保管。
 
 题库、答案和教师入口均可公开查看，适合练习和演示。下载本仓库的 `index.html` 后也可以离线使用。
+
+## 源码与版本
+
+[发布版本与离线网页](https://github.com/MSA-Pioneers-Alliance/ap-chem-unit8-graph/releases) · [更新记录](CHANGELOG.md)
+
+GitHub Pages 发布 `main` 根目录下的 `index.html`。每个正式版本都有独立的 Git 标签，便于下载、比较和回退。
+
+| 文件 | 用途 |
+| --- | --- |
+| [curriculum.mjs](src/curriculum.mjs) | 主题、考点、题目映射与讲解 |
+| [core.mjs](src/core.mjs) | 掌握判定、错题登记、推荐与记录校验 |
+| [app.mjs](src/app.mjs)、[style.css](src/style.css) | 网页交互与布局 |
+| [bank-extracted.json](src/bank-extracted.json)、[assets](src/assets) | 题目、答案和题图 |
+| [source-manifest.json](src/source-manifest.json) | 原题来源与校验值 |
+| [build.py](src/build.py) | 生成可离线打开的单文件网页 |
+
+### 构建与检查
+
+使用 Python 3.12、Node.js 24、npm 和 Google Chrome。在仓库根目录运行以下命令。构建需要的题图已随仓库提供，无需原始 PDF。
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+npm ci
+npm run verify
+```
+
+`npm run verify` 会重新生成网页，检查脚本语法，运行逻辑测试和浏览器测试，并检查网页与当前提交是否一致。测试截图和模拟备份保存在本地的 `src/qa/`，不会提交。
+
+### 发布与回退
+
+1. 从最新的 `main` 创建工作分支，在 `src/` 修改源码或题目。直接编辑 `index.html` 的内容会在下次构建时被覆盖。
+2. 依次运行 `npm run build`、`npm test` 和 `npm run test:browser`。核对变更，更新版本号与 `CHANGELOG.md`，把源码和对应的 `index.html` 一起提交。
+3. 在已提交的版本上运行 `npm run verify`。合入 `main` 后核对线上页面，再为这个提交创建带注释的版本标签和 GitHub Release，附上同一版的 `index.html`。
+4. 需要回退时，从最新的 `main` 创建修复分支，使用 `git revert` 撤销对应的发布提交并重新验证。保留历史标签，在新的修复版本中记录回退原因。

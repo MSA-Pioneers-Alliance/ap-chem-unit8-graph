@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
+.env
+.env.*
+src/qa/
+src/compiled-check.js
+src/question-mapping.json
+*.pdf
+*学习记录备份*.json
+*.orig
+*.rej

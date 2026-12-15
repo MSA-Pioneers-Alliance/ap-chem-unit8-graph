@@ -1,0 +1,14 @@
+{
+  "name": "ap-chem-unit8-graph",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 src/build.py && node --check src/compiled-check.js",
+    "test": "node --test src/core.test.mjs",
+    "test:browser": "node src/browser.test.mjs",
+    "verify": "npm run build && npm test && npm run test:browser && git diff --exit-code HEAD -- index.html"
+  },
+  "devDependencies": {
+    "playwright": "1.59.1"
+  }
+}

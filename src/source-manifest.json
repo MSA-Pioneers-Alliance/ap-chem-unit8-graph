@@ -1,0 +1,335 @@
+[
+  {
+    "file": "SG_810FMCQ_629ed53f586714.629ed540ee1916.46460026.pdf",
+    "pages": 1,
+    "sha256": "037f1792e86197f72c3fa688b8afc1cbef76d905c1bf966ae67cf5d4f0e1aace",
+    "role": "scoring",
+    "topic": "8.10",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "SG_81FMCQ_629eb148912d39.629eb149b8f3e8.65522858.pdf",
+    "pages": 3,
+    "sha256": "cccafa8b3fe9ddcaeca6077625486aa26c0b89597f6326326e12fbae9013d10d",
+    "role": "scoring",
+    "topic": "8.1",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "SG_81SMCQ_629eb172884803.629eb174d69442.74015025.pdf",
+    "pages": 2,
+    "sha256": "9ae7a221d185f19bb8ae01b3d773b1ac7319892ea413eeb97dc413bb9fc4bd37",
+    "role": "scoring",
+    "topic": "8.1",
+    "set": "S",
+    "questionCount": 7
+  },
+  {
+    "file": "SG_82FMCQ_629eb1c405d138.629eb1c52d5819.64608777.pdf",
+    "pages": 1,
+    "sha256": "49bbf7a482e211427a0d7574b94498b583739c2f3dc94e603b28005e2555f551",
+    "role": "scoring",
+    "topic": "8.2",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "SG_82SMCQ_629eb1a2b0da47.629eb1a36611c8.17591113.pdf",
+    "pages": 1,
+    "sha256": "fd36396154e72e530df5bd64d6e758bf411514fe93a0677e1097b12c462af85c",
+    "role": "scoring",
+    "topic": "8.2",
+    "set": "S",
+    "questionCount": 2
+  },
+  {
+    "file": "SG_83FMCQ_629eb1f18dace6.629eb1f3917904.47256253.pdf",
+    "pages": 2,
+    "sha256": "2063ff2339634d24af5569dcca893a7614292ded49818e3cd3a77c7d6c19094d",
+    "role": "scoring",
+    "topic": "8.3",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "SG_83SMCQ_629eb22b216627.629eb22d4839a5.88074064.pdf",
+    "pages": 5,
+    "sha256": "3a80cf99d576cbe16e9c5c22b34a66024764b4f053d4a436b44763cdc7f8d432",
+    "role": "scoring",
+    "topic": "8.3",
+    "set": "S",
+    "questionCount": 16
+  },
+  {
+    "file": "SG_84FMCQ_629eb28f638139.629eb290c6a4a0.77719043.pdf",
+    "pages": 1,
+    "sha256": "0352645f87259241210da12d81d760dd807c22f292601458e9bf4bb5861375d5",
+    "role": "scoring",
+    "topic": "8.4",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "SG_84SMCQ_629eb25a1489f0.629eb25b1d80c5.02428016.pdf",
+    "pages": 2,
+    "sha256": "8facbe63f592c421de9932ec450dbb99974a4b0398d12dd4e57f81a2a335438a",
+    "role": "scoring",
+    "topic": "8.4",
+    "set": "S",
+    "questionCount": 7
+  },
+  {
+    "file": "SG_85FMCQ_629eb2f28f20a4.629eb2f3b57630.97369520.pdf",
+    "pages": 3,
+    "sha256": "59bf1f3a1d52ef13a9269927f2bde60a42f5975f0fcc7b4a184121cfb59d5117",
+    "role": "scoring",
+    "topic": "8.5",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "SG_85SMCQ_629eb36784bec7.629eb3698b3ed2.97675937.pdf",
+    "pages": 17,
+    "sha256": "60ebe611f3021348d1ff755d7a9bbc4c008eda5015785411f04e2020a0abb1d5",
+    "role": "scoring",
+    "topic": "8.5",
+    "set": "S",
+    "questionCount": 22
+  },
+  {
+    "file": "SG_86FMCQ_629ed452d4f5a8.629ed453e12373.19920661.pdf",
+    "pages": 3,
+    "sha256": "ac4c7e45a1fa0a3d5f38e2bfad2a76878e242acacc8d7f73423d4ce3a0eadd30",
+    "role": "scoring",
+    "topic": "8.6",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "SG_86SMCQ_629eb440857e93.629eb4419db142.47500992.pdf",
+    "pages": 3,
+    "sha256": "5d7c84216a3b3ea3deba2fe850cd215cba7c8ac7b4cba787d8d9ece8ed05cce2",
+    "role": "scoring",
+    "topic": "8.6",
+    "set": "S",
+    "questionCount": 5
+  },
+  {
+    "file": "SG_87FMCQ_629ed4737502e1.629ed4752a3a54.64250910.pdf",
+    "pages": 2,
+    "sha256": "8bd048826606380d055e6064fbf1f6398a2f65389ca0d14cca30c9680c3d31ef",
+    "role": "scoring",
+    "topic": "8.7",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "SG_87SMCQ_629ed493994af3.629ed494650408.64526793.pdf",
+    "pages": 4,
+    "sha256": "29bf4a95ae7f14882d8cb64f0e1f0554b94390cbf43a01f0c033dc468e0cdc41",
+    "role": "scoring",
+    "topic": "8.7",
+    "set": "S",
+    "questionCount": 2
+  },
+  {
+    "file": "SG_88FMCQ_629ed4e1d54bf8.629ed4e41a6bc6.49641973.pdf",
+    "pages": 2,
+    "sha256": "441bc89f453bbdd2caa5fabfd8d9588c5a5b5bb711cb22984cd8d57f2296d761",
+    "role": "scoring",
+    "topic": "8.8",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "SG_88SMCQ_629ed4aa973b45.629ed4aba87457.48077107.pdf",
+    "pages": 3,
+    "sha256": "73864fb0fe207b0e47492b68d6414bd32d181a7b3834663deb2bb4767ac74d7e",
+    "role": "scoring",
+    "topic": "8.8",
+    "set": "S",
+    "questionCount": 7
+  },
+  {
+    "file": "SG_89FMCQ_629ed50451a763.629ed505b518f9.24835987.pdf",
+    "pages": 1,
+    "sha256": "7085bb16e8c0a394d1c0991eca8707349b4f4a84751211f04fc32bf18262d291",
+    "role": "scoring",
+    "topic": "8.9",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "SG_89SMCQ_629ed521b25651.629ed522ceee94.53968614.pdf",
+    "pages": 3,
+    "sha256": "6ec53e2393d90f09e0637c644b00c5ad3772bfdedfaa7bad70f9c06d14e8f140",
+    "role": "scoring",
+    "topic": "8.9",
+    "set": "S",
+    "questionCount": 5
+  },
+  {
+    "file": "TB_810FMCQ_629ed5468f1d17.629ed548154120.76952467.pdf",
+    "pages": 1,
+    "sha256": "3e22a3e79bd446f9205668ae567b2c3a0a825967e0b77926abaa45e9d82f2b8e",
+    "role": "questions",
+    "topic": "8.10",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "TB_81FMCQ_629eb13d32cf09.629eb13e4e2265.38066658.pdf",
+    "pages": 3,
+    "sha256": "980943c7a3a8eab258332b2667d01c318886720de3724a297d6f2b617a5755dc",
+    "role": "questions",
+    "topic": "8.1",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "TB_81SMCQ_629eb17b0f5217.629eb17c5a2a53.37200371.pdf",
+    "pages": 2,
+    "sha256": "3e6642a565df90423f9582c165b74b53e2073ad55fb0f329c7e64e59b9a1b080",
+    "role": "questions",
+    "topic": "8.1",
+    "set": "S",
+    "questionCount": 7
+  },
+  {
+    "file": "TB_82FMCQ_629eb1caed0049.629eb1cc1277e1.59620468.pdf",
+    "pages": 1,
+    "sha256": "9d96f5bd9926e3879b5853965e3744b71d03a591933e594e9713f7f0d4d10b91",
+    "role": "questions",
+    "topic": "8.2",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "TB_82SMCQ_629eb1999a9939.629eb19a50a538.43306582.pdf",
+    "pages": 1,
+    "sha256": "7748204cd7ba49cbda2ea1a167c9fc622f5df8912b7cad43df2a43e331fb7f19",
+    "role": "questions",
+    "topic": "8.2",
+    "set": "S",
+    "questionCount": 2
+  },
+  {
+    "file": "TB_83FMCQ_629eb1fb75fa77.629eb1fd469621.00892709.pdf",
+    "pages": 2,
+    "sha256": "98b16a024c01025cd045a4467358d67961c22401b329dcf67af778e04a741139",
+    "role": "questions",
+    "topic": "8.3",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "TB_84FMCQ_629eb29704c0e9.629eb29875a3c6.95023084.pdf",
+    "pages": 1,
+    "sha256": "c26523c43cc6f3992d75da4e0262ece1cc51d93458e8b71b6aefc95536456054",
+    "role": "questions",
+    "topic": "8.4",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "TB_84SMCQ_629eb2638e5516.629eb264799c75.63528541.pdf",
+    "pages": 2,
+    "sha256": "bf14c8872ea36e2125f1b1a899d0eb618f02df513029710ea0a5f558c1462d37",
+    "role": "questions",
+    "topic": "8.4",
+    "set": "S",
+    "questionCount": 7
+  },
+  {
+    "file": "TB_85FMCQ_629eb2fb3e9026.629eb2fc6561a6.96284491.pdf",
+    "pages": 3,
+    "sha256": "9650322e90b9cc631451cd14fb5d739ba1f890b1836d98fd2dc2f31703191257",
+    "role": "questions",
+    "topic": "8.5",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "TB_85SMCQ_629eb33c711698.629eb33f6200c1.19130695.pdf",
+    "pages": 17,
+    "sha256": "cc0c98c4097b1676c480ae101536504c73c325476347ebeb7cab6a9651e6e667",
+    "role": "questions",
+    "topic": "8.5",
+    "set": "S",
+    "questionCount": 22
+  },
+  {
+    "file": "TB_86FMCQ_629ed45a1082f3.629ed45b16e828.12464466.pdf",
+    "pages": 2,
+    "sha256": "1f685fe1e03b8d337dc67c1a1e2fd4bcfb0b7107b5feff7950bc1c2957ada377",
+    "role": "questions",
+    "topic": "8.6",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "TB_86SMCQ_629eb44b981028.629eb44c8c4d50.54607194.pdf",
+    "pages": 3,
+    "sha256": "744bfbaa93cbbdc8d0b47efdf291a491f18227f1008c176bbaa42dc0c3af52a5",
+    "role": "questions",
+    "topic": "8.6",
+    "set": "S",
+    "questionCount": 5
+  },
+  {
+    "file": "TB_87FMCQ_629ed47ce36ad2.629ed47e8b82d3.33098146.pdf",
+    "pages": 2,
+    "sha256": "01da19c01fe8c89ff474ffddd9fdc6fae590690b03101287d430f8fe3d644483",
+    "role": "questions",
+    "topic": "8.7",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "TB_87SMCQ_629ed492cc98a9.629ed4938db524.04592230.pdf",
+    "pages": 4,
+    "sha256": "715d648c78cb85a3f89bb1b7ce3be4f9ca851395cf0f15788d7b93c57d531794",
+    "role": "questions",
+    "topic": "8.7",
+    "set": "S",
+    "questionCount": 2
+  },
+  {
+    "file": "TB_88FMCQ_629ed4ead7c3b9.629ed4ed02b652.92773977.pdf",
+    "pages": 2,
+    "sha256": "cf9e4847c1595ff46df04fca1c3977137900837aecbc2ddbe2ec2e624b2a6d27",
+    "role": "questions",
+    "topic": "8.8",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "TB_88SMCQ_629ed4b9776f70.629ed4ba807bf0.34947774.pdf",
+    "pages": 3,
+    "sha256": "0a4749a22a8ea320b2ef9ddd2857cb3d5ee32476781cbd85cda77138e89f7fad",
+    "role": "questions",
+    "topic": "8.8",
+    "set": "S",
+    "questionCount": 7
+  },
+  {
+    "file": "TB_89FMCQ_629ed50c2cfa24.629ed50d792511.06667839.pdf",
+    "pages": 1,
+    "sha256": "81c5f8672b158b9e4c5f226b38f8bfd8bb0c14071cad4574cd2ef8f612965aa7",
+    "role": "questions",
+    "topic": "8.9",
+    "set": "F",
+    "questionCount": 3
+  },
+  {
+    "file": "TB_89SMCQ_629ed520d5a247.629ed521f1a173.44245425.pdf",
+    "pages": 3,
+    "sha256": "1e61d43fbc800344d85cd4fe3c8861b294f34e9f2dd8ac1e0febab3d278f4157",
+    "role": "questions",
+    "topic": "8.9",
+    "set": "S",
+    "questionCount": 5
+  }
+]
