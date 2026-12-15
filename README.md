@@ -19,6 +19,12 @@
 
 题库、答案和教师入口均可公开查看，适合练习和演示。下载本仓库的 `index.html` 后也可以离线使用。
 
+## 团队协作
+
+从 [任务列表](https://github.com/MSA-Pioneers-Alliance/ap-chem-unit8-graph/issues) 领取工作，按[协作指南](docs/collaboration.md)填写负责人、改动范围和验收步骤。使用 AI 时先阅读 [AGENTS.md](AGENTS.md)。[试点设计](docs/design/2026-12-15-multi-agent-pilot.md)记录分工与上线条件。
+
+并行开发时，各分支提交自己负责的源码。集成人在同一份源码上统一生成网页并提交 PR。公开讨论和截图只使用虚拟数据，请勿附上真实学生信息或学习备份。
+
 ## 源码与版本
 
 [发布版本与离线网页](https://github.com/MSA-Pioneers-Alliance/ap-chem-unit8-graph/releases) · [更新记录](CHANGELOG.md)
@@ -51,6 +57,6 @@ npm run verify
 ### 发布与回退
 
 1. 从最新的 `main` 创建工作分支，在 `src/` 修改源码或题目。直接编辑 `index.html` 的内容会在下次构建时被覆盖。
-2. 依次运行 `npm run build`、`npm test` 和 `npm run test:browser`。核对变更，更新版本号与 `CHANGELOG.md`，把源码和对应的 `index.html` 一起提交。
-3. 在已提交的版本上运行 `npm run verify`。合入 `main` 后核对线上页面，再为这个提交创建带注释的版本标签和 GitHub Release，附上同一版的 `index.html`。
+2. 依次运行 `npm run build`、`npm test` 和 `npm run test:browser`。由集成人核对变更，确保 PR 同时包含源码和对应的 `index.html`。正式发布新版本时再更新版本号与 `CHANGELOG.md`。
+3. 在已提交的版本上运行 `npm run verify`。待 `verify-site` 通过、讨论解决、独立 Agent 复核完成，由获准的集成人合入 `main`。常规 PR 无需队友批准。核对线上页面后再关闭任务。正式发版时创建带注释的版本标签和 GitHub Release，附上同一版的 `index.html`。
 4. 需要回退时，从最新的 `main` 创建修复分支，使用 `git revert` 撤销对应的发布提交并重新验证。保留历史标签，在新的修复版本中记录回退原因。

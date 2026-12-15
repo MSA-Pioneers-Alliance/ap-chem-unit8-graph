@@ -1,0 +1,68 @@
+name: 协作任务
+description: 明确目标、分工、改动范围与可复现的验收步骤。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这是公开任务。只用虚拟数据，勿粘贴学生记录、备份、密钥或本机路径。
+        用 Assignees 指定一位实际负责人。需求池阶段不确定的字段可以填「待定」，开工前补齐。
+  - type: textarea
+    id: goal
+    attributes:
+      label: 目标与预期结果
+      description: 谁遇到什么问题，完成后会有什么可见变化？
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 优先级
+      options:
+        - P0 · 当前必须完成
+        - P1 · 下一个迭代
+        - P2 · 后续候选
+    validations:
+      required: true
+  - type: input
+    id: people
+    attributes:
+      label: 负责人、执行角色与独立验收人
+      description: 填写负责人和验收人的 GitHub 用户名，以及执行者的角色或任务号。
+    validations:
+      required: true
+  - type: input
+    id: base
+    attributes:
+      label: 基线提交、分支与工作区代号
+      placeholder: 26dd6eb · codex/2-collaboration · A
+    validations:
+      required: true
+  - type: input
+    id: dependencies
+    attributes:
+      label: 总单与前置依赖
+      description: 写明关联 Issue 编号、需要先完成的事项和阻塞条件。无依赖时填「无」。
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 可写路径与禁止改动
+      placeholder: |
+        允许修改的仓库相对路径
+        禁止修改的文件、功能及线上设置
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收步骤与通过标准
+      description: 每项列出操作或命令、期望结果，以及应提供的证据。
+      placeholder: "- [ ] 操作 → 期望结果 → 证据"
+    validations:
+      required: true
+  - type: textarea
+    id: handoff
+    attributes:
+      label: 交付证据与下一步
+      description: 随任务更新。填写提交、PR、检查链接、实际结果、未提交差异、阻塞原因、解锁条件和接手人。
