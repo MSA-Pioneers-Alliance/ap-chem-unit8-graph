@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'"
+    />
+    <title>缓冲溶液 · AP Chemistry · MSA</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="data:," />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="./" class="brand" data-action="map" aria-label="MSA 知识地图"
+        ><svg viewBox="-22 -22 44 44" width="34" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="2.5">
+            <ellipse rx="21" ry="9" transform="rotate(-32)" />
+            <ellipse rx="21" ry="9" transform="rotate(32)" />
+          </g>
+          <circle r="3.5" fill="currentColor" /></svg
+        >MSA</a
+      >
+      <span class="unit">AP CHEMISTRY　/　UNIT 08</span>
+      <nav><button data-action="map">知识探索</button><button data-action="exam">真题挑战</button></nav>
+      <button data-action="history" class="history">学习记录</button>
+      <button data-action="tutor" class="mobileAsk" aria-label="问导师">问导师</button>
+    </header>
+    <div id="notice" role="status"></div>
+    <main tabindex="-1"></main>
+    <footer>
+      <span>公开体验版　·　仅限本机模拟，请勿输入个人信息</span
+      ><button data-action="tutor" class="ask">
+        <svg width="27" height="28" viewBox="0 0 27 28" aria-hidden="true">
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="3"
+            d="M3 12v5M8 7v15M13 3v22M18 6v16M23 11v6"
+          /></svg
+        >问导师 <kbd></kbd>
+      </button>
+    </footer>
+    <dialog aria-labelledby="dialogTitle"></dialog>
+    <noscript>请启用 JavaScript 体验交互实验。</noscript>
+  </body>
+</html>
