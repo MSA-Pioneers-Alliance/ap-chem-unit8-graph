@@ -6,7 +6,8 @@
     "build": "python3 src/build.py && node --check src/compiled-check.js",
     "test": "node --test src/core.test.mjs",
     "test:browser": "node src/browser.test.mjs",
-    "verify": "npm run build && npm test && npm run test:browser && git diff --exit-code HEAD -- index.html"
+    "verify": "npm run build && npm test && npm run test:browser && npm run test:preview && git diff --exit-code HEAD -- index.html",
+    "test:preview": "node src/preview.test.mjs"
   },
   "devDependencies": {
     "playwright": "1.59.1"
